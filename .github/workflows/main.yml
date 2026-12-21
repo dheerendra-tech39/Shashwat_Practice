@@ -14,7 +14,8 @@ jobs:
         run: echo "Hello, world!"
 
       - name: Azure login
-        run: az login --service-principal --username mzj8Q~GNp-hQuHocr6QOpaaeGHQlDLtpTU1nncTN --password d1625821-ced2-4ac6-b73c-1a1d2311fe63 --tenant c19495c3-7313-414d-bf97-f60a4fbc2c0d
+        run: az login --service-principal --username 5d678e14-29ef-4cf2-a50a-aaf0b2cee80b --password d1625821-ced2-4ac6-b73c-1a1d2311fe63 --tenant c19495c3-7313-414d-bf97-f60a4fbc2c0d
+   
 
       - name: init
         run: terraform init
