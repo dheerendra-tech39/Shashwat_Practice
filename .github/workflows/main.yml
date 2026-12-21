@@ -1,0 +1,26 @@
+name: Shashwat27
+
+on:
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: self-hosted
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Run a one-line script
+        run: echo "Hello, world!"
+
+      - name: Azure login
+        run: az login --service-principal --username mzj8Q~GNp-hQuHocr6QOpaaeGHQlDLtpTU1nncTN --password d1625821-ced2-4ac6-b73c-1a1d2311fe63 --tenant c19495c3-7313-414d-bf97-f60a4fbc2c0d
+
+      - name: init
+        run: terraform init
+
+      - name: plan
+        run: terraform plan
+
+      - name: apply
+        run:  terraform apply -auto-approve
