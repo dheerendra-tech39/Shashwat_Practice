@@ -14,7 +14,7 @@ jobs:
         run: echo "Hello, world!"
 
       - name: Azure login
-        run: az login --service-principal --username 6b5b018e-b3a9-418c-b9bb-902c92a86a7a --password 35f6cc64-f82a-4b51-956a-79d4bb38884 --tenant c19495c3-7313-414d-bf97-f60a4fbc2c0d
+        run: az login --service-principal --username 6b5b018e-b3a9-418c-b9bb-902c92a86a7a --password YWR8Q~CbcnqZ2kU05aeJGPcWQ~z9rSbva_FE.a0F --tenant c19495c3-7313-414d-bf97-f60a4fbc2c0d
    
 
       - name: init
